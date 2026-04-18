@@ -1,0 +1,14 @@
+<script>
+(function(){
+  const css = `
+    /* paste your CSS here */
+    body { background: #111; }
+    .myFloating { position: fixed; top: 12%; left: 50%; transform: translateX(-50%); pointer-events: none; z-index:99999; }
+  `;
+  const s = document.createElement('style');
+  s.type = 'text/css';
+  s.appendChild(document.createTextNode(css));
+  document.head.appendChild(s);
+})();
+</script>
+
